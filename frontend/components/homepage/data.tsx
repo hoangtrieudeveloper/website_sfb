@@ -12,7 +12,6 @@ export const partners = [
     "/images/partners/botaichinh.png",
     "/images/partners/hvcsnd.png",
     "/images/partners/hưng-yên.png",
-    "/images/partners/logo3.png",
     "/images/partners/namviet.png",
     "/images/partners/sotttt-removebg-preview.png",
     "/images/partners/usaid.png",
